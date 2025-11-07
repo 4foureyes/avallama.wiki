@@ -1,27 +1,27 @@
-## Welcome to the Avallama wiki! 
-Avallama is a local AI desktop app powered by Ollama. This wiki is the place to learn about new updates, upcoming features, and how to contribute to this project.
+## Welcome to the Avallama Wiki!
+Avallama is a local AI desktop app powered by Ollama. This wiki is your hub for updates, upcoming features, and additional information.
 
-### Upcoming Release: v0.2.0
+### **Update: Release Date Announced**
+Our upcoming update, v0.2.0, is nearly complete. We’re targeting a release date of **November 23, 2025**.  
+Below are the main features you can expect in this version.
 
-With Avallama v0.2.0 on the way, we want to highlight some of the features we are actively implementing in this release:
+### **Upcoming Release: v0.2.0**
+Here’s what’s coming in the next release:
 
 - **Conversations**
-    - Support for **multiple conversations**
-    - Start a fresh one with the **New Conversation** button, or continue where you left off
+  - Support for **multiple conversations**
+  - Start a new chat with the **New Conversation** button or continue an existing one
 - **Models**
-    - Support for **any model available through Ollama**
-    - New **Model Manager** interface to easily manage and download models
+  - Support for **any model available through Ollama**
+  - A new **Model Manager** interface for easier model management and downloads
 - **UI Overhaul**
-    - Snappier, more responsive interface
-    - Improvements to navigation and workflow
+  - Faster and more responsive interface
+  - Improved navigation and overall workflow
 
 ### **Additional Upcoming Changes**
-
-- **Rolling Release Model**
-    - After v0.2.0, Avallama will adopt rolling releases
-    - Users will get new features as soon as they are ready
+- **Continuous Delivery Model**
+  - After v0.2.0, Avallama will adopt a continuous delivery workflow  
+  - New features and improvements will be released more frequently in smaller updates
 - **Open Source Contributions**
-    - Preparing the codebase for contributions
-    - Refactoring and rewriting to improve maintainability
-
-
+  - Preparing the codebase for external contributions  
+  - Refactoring and cleanup to improve maintainability
