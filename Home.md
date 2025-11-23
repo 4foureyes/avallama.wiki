@@ -3,7 +3,7 @@ Avallama is a local AI desktop app powered by Ollama. This wiki is your hub for 
 
 ### Guides
 
-Coming soon...
+[General guide](https://github.com/4foureyes/avallama/wiki/Guide)
 
 ### **New Release: v0.2.0**
 Here’s what changes in our most recent release:
