@@ -1,9 +1,9 @@
 # Avallama Guide
 
-This guide serves as a document to help you get to know avallama.
+This guide provides an overview of how to install, configure and use avallama.
 
 ## Installation
-Details on installing avallama are available in the README of the repository. 
+Installation instructions are available in the README of the repository. 
 
 Officially supported platforms are: 
 - **Windows x64** 
@@ -11,54 +11,70 @@ Officially supported platforms are:
 - **Arch Linux x64**
 - **macOS arm64** and **macOS x64** 
 
-The app is frequently tested on **Windows x64**, **Debian GNU/Linux x64** and **macOS arm64**, while additional testing is also conducted on other platforms.
+The app is regularly tested on **Windows x64**, **Debian GNU/Linux x64** and **macOS arm64**. Other supported platforms receive testing, but with less frequency.
 
 You may also build the app from source on different platforms, but please do not report platform-specific issues on platforms that are not officially supported.
 
 ## Getting started
 
-Upon opening the application for the first time, you will be greeted by a short optional guide to show you a little bit of the application's functionality.
+When you launch avallama for the first time, you will be greeted by a short optional guide to show you a little bit of the application's functionality. This guide appears only once, unless the application is reinstalled or its configuration files are removed.
 
-This guide only appears the first time you open the app until you reinstall it or delete the configuration files.
+After the guide is complete, you will be prompted to select how avallama should connect to ollama:
+- Run ollama localy, or
+- Connect to an ollama instance on your network
 
-After the guide is complete, you will be prompted to select whether you want to run ollama locally, or connect to an ollama instance on your network. Select whichever option is applicable for your setup. This can be changed later in settings.
+This setting can be changed later at any time.
 
-If you select that you want to run ollama locally, but do not have ollama installed, you will be prompted to install ollama before using the application. This warning should go away once you install ollama.
+If you choose to run ollama locally, but do not have ollama installed, you will be prompted to install ollama before using the application. This warning should go away once you install ollama.
 
 ## Chat
 Avallama allows you to chat with open-source LLMs available through Ollama.
 
-To begin a chat, simply select a downloaded model from the dropdown menu at the top of the application window, and send a chat message. When sending a chat the first time after opening the app, allow some time for the model to be loaded into your system's memory.
+To begin:
+- Select a downloaded model from the dropdown at the top of the application window
+- Enter your message and send it
 
-To switch the model you are chatting with, simply select a different model from the dropdown menu at the top of the application window.
+When sending a chat the first time after opening the app, allow some time for the model to be loaded into your system's memory.
 
-If no models are downloaded, you can navigate to the model manager, located next to the settings icon in the bottom right corner.
+Switching models is done by selecting a different model from the same dropdown.
+
+If you don't have any models installed, open the **Model Manager** using the icon next to **Settings** in the bottom-right corner.
 
 ## Conversations
-Conversations can be created by clicking the "New" button in the top right corner of the application window. All conversations in the app are stored in a local database on your system.
+Conversations can be created by clicking the **New** button in the top right corner. 
 
-To delete a conversation, including all its messages, right click on the conversation, and click `Delete`.
+All conversations in the app are stored in a local database on your system.
+
+To delete a conversation, including all its messages, right click on the conversation, and select **Delete**.
 
 ## Model Manager
-The model manager interface is the main interface for managing local LLMs. Here you are able to list, search, download and remove models from your system.
+The Model Manager provides tools for listing, searching, downloading and removing local models.
 
-When opening the model manager for the first time, the local model library needs to be setup. This procedure downloads model data from the official ollama website. Please keep in mind that this can take several minutes to complete, please do not close the application while this procedure is running.
+When opening the Model Manager for the first time, the local model library needs to be setup. This process downloads model metadata from the official ollama website. This can take several minutes to complete, please do not close the application during this step.
 
-Once the model data has been collected, you can start using the model manager to search for, download or remove models from your system.
+Once the model metadata has been collected, you can browse available models, download new ones, or remove existing ones. Selecting **Learn more** on a model opens its page on the official ollama website.
 
-When viewing a model in the model manager, clicking `Learn more` will open the model's page on the official ollama website.
-
-To update the local model library, simply click the `Update model library` button in Settings.
+To update the local model library, use the **Update model library** button in **Settings**.
 
 ## Settings
-Settings available in the app are:
+Available settings are:
+
+**General**
 - **Language**: Currently only English or Hungarian. The app needs to be restarted for these changes to take effect.
 - **Color scheme**: Light, Dark or System
+
+**Chat Behavior**
+
 - **Scroll to bottom**: Automatic, Button, or none
-- **Ollama API Host**: default is localhost
-- **Ollama API Port**: default is 11434
 - **Show informational message**s: Toggle displaying informational messages about the model and the app's status on the top of the conversation
 
-Here you can also find the `Update model library` and `Reset to default` buttons.
+**Ollama Connection**
 
-Additional info about the app and a link to the GitHub repository is also found here.
+- **Ollama API Host**: default is localhost
+- **Ollama API Port**: default is 11434
+
+**Utilities**
+- **Update model library**
+- **Reset to default**
+
+Additional info about the app and a link to the GitHub repository are also available here.
