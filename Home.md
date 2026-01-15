@@ -5,23 +5,25 @@ Avallama is a local AI desktop app powered by Ollama. This wiki is your hub for 
 
 [General guide](https://github.com/4foureyes/avallama/wiki/Guide)
 
-### **New Release: v0.2.0**
-Here’s what changes in our most recent release:
+### **Upcoming Release: v0.2.1**
+Here’s what we are planning for our upcoming update, coming on February 1, 2026:
 
-- **Conversations**
-  - Support for **multiple conversations**
-  - Start a new chat with the **New Conversation** button or continue an existing one
-- **Models**
-  - Support for **any model available through Ollama**
-  - A new **Model Manager** interface for easier model management and downloads
-- **UI Overhaul**
-  - Faster and more responsive interface
-  - Improved navigation and overall workflow
-
+- **Download Queue**
+  - Download multiple models sequentially
+  - View queued, active, and completed downloads
+  - Pause and resume downloads
+- **Quality of Life improvements**
+  - Conversation search
+  - Message deletion
+  - Proper offline functionality
+  - Proper timeout handling for long operations (e.g. loading large model in memory)
+  - Fixed process handling on Linux, with full support for systemd based systems
+  - Improved macOS installation
+- **Various other bug fixes**
 
 **Additional Changes**
-- **Continuous Delivery Model**
-  - Avallama is adopting a continuous delivery workflow  
-  - New features and improvements will be released more frequently in smaller updates
+- Code comments translated to English
+- Refactor of critical services to improve reliability and future extensibility
+- Updated dependencies
 
 
