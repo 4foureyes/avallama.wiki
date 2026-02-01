@@ -5,16 +5,6 @@ This guide provides an overview of how to install, configure and use avallama.
 ## Installation
 Installation instructions are available in the README of the repository. 
 
-Officially supported platforms are: 
-- **Windows x64** 
-- **Debian GNU/Linux x64**
-- **Arch Linux x64**
-- **macOS arm64** and **macOS x64** 
-
-The app is regularly tested on **Windows x64**, **Debian GNU/Linux x64** and **macOS arm64**. Other supported platforms receive testing, but with less frequency.
-
-You may also build the app from source on different platforms, but please do not report platform-specific issues on platforms that are not officially supported.
-
 ## Getting started
 
 When you launch avallama for the first time, you will be greeted by a short optional guide to show you a little bit of the application's functionality. This guide appears only once, unless the application is reinstalled or its configuration files are removed.
