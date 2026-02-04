@@ -3,7 +3,7 @@
 This guide provides an overview of how to install, configure and use avallama.
 
 ## Installation
-Installation instructions are available in the README of the repository. 
+Installation instructions are available in the [README](https://github.com/4foureyes/avallama/blob/main/README.md) of the repository. 
 
 ## Getting started
 
