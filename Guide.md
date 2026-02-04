@@ -24,6 +24,8 @@ To begin:
 - Select a downloaded model from the dropdown at the top of the application window
 - Enter your message and send it
 
+To delete a chat message, right click on the message and select **Delete**.
+
 When sending a chat the first time after opening the app, allow some time for the model to be loaded into your system's memory.
 
 Switching models is done by selecting a different model from the same dropdown.
