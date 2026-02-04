@@ -44,6 +44,8 @@ When opening the Model Manager for the first time, the local model library needs
 
 Once the model metadata has been collected, you can browse available models, download new ones, or remove existing ones. Selecting **Learn more** on a model opens its page on the official ollama website.
 
+When downloading, depending on the **Parallel downloads** setting, models will either be downloaded sequentially, or at the same time. Parallel downloads currently support **up to 5** downloads at once.
+
 To update the local model library, use the **Update model library** button in **Settings**.
 
 ## Settings
@@ -56,12 +58,15 @@ Available settings are:
 **Chat Behavior**
 
 - **Scroll to bottom**: Automatic, Button, or none
-- **Show informational message**s: Toggle displaying informational messages about the model and the app's status on the top of the conversation
+- **Show informational messages**: Toggle displaying informational messages about the model and the app's status on the top of the conversation
 
 **Ollama Connection**
 
 - **Ollama API Host**: default is localhost
 - **Ollama API Port**: default is 11434
+
+**Application Behavior**
+- **Parallel downloads**: Enable downloading multiple models at the same time. When disabled, models will be downloaded sequentially in a queue.
 
 **Utilities**
 - **Update model library**
