@@ -33,7 +33,7 @@ Switching models is done by selecting a different model from the same dropdown.
 If you don't have any models installed, open the **Model Manager** using the icon next to **Settings** in the bottom-left corner.
 
 ## Conversations
-Conversations can be created by clicking the **New** button in the top right corner. 
+Conversations can be created by clicking the **New** button in the top left corner. 
 
 All conversations in the app are stored in a local database on your system.
 
