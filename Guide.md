@@ -11,7 +11,7 @@ When you launch avallama for the first time, you will be greeted by a short opti
 
 After the guide is complete, you will be prompted to select how avallama should connect to ollama:
 - Run ollama localy, or
-- Connect to an ollama instance on your network
+- Connect to an ollama instance on your network (more info about this [here](https://github.com/4foureyes/avallama/wiki/Using-Avallama-with-a-remote-Ollama-instance))
 
 This setting can be changed later at any time.
 
