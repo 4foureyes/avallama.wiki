@@ -30,7 +30,7 @@ To delete a chat message, right click on the message and select **Delete**.
 
 Switching models is done by selecting a different model from the same dropdown.
 
-If you don't have any models installed, open the **Model Manager** using the icon next to **Settings** in the bottom-right corner.
+If you don't have any models installed, open the **Model Manager** using the icon next to **Settings** in the bottom-left corner.
 
 ## Conversations
 Conversations can be created by clicking the **New** button in the top right corner. 
